@@ -22,7 +22,7 @@ const base = ORIGIN;
 const structured = (description: string) => ({
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": `${base}/#org`, name: "Pluck", legalName: "Codú Limited", url: base, logo: `${base}/icon-512.png`, sameAs: [REPO_URL] },
+    { "@type": "Organization", "@id": `${base}/#org`, name: "Pluck", founder: { "@type": "Person", name: "Niall Maher" }, url: base, logo: `${base}/icon-512.png`, sameAs: [REPO_URL] },
     { "@type": "WebSite", "@id": `${base}/#site`, name: "Pluck", url: base, publisher: { "@id": `${base}/#org` } },
     {
       "@type": "SoftwareApplication",

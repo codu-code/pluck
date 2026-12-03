@@ -395,7 +395,7 @@
       "description": "O que o Pluck armazena, o que ele nunca faz e como levar tudo com você."
     },
     "title": "Privacidade",
-    "lede": "Versão curta: armazenamos o que você colhe para você ler depois. Não lemos, não vendemos e não usamos para alimentar nenhum modelo. Última atualização em 24 de novembro de 2026.",
+    "lede": "Versão curta: armazenamos o que você colhe para você ler depois. Não lemos, não vendemos e não usamos para alimentar nenhum modelo. Última atualização em 3 de dezembro de 2026.",
     "sections": {
       "store": {
         "title": "O que armazenamos",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Dúvidas",
-      "body": "Mande um e-mail para <mail>{email}</mail> e respondemos em até 30 dias. A empresa por trás do Pluck é a Codú Limited, da Irlanda."
+      "body": "Mande um e-mail para <mail>{email}</mail> e respondemos em até 30 dias. O Pluck é criado e mantido por Niall Maher, um desenvolvedor independente na Irlanda."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "A biblioteca é sua, seja decente com as listas públicas, e você sempre pode exportar e hospedar o Pluck você mesmo."
     },
     "title": "Termos",
-    "lede": "Versão curta: a biblioteca é sua, seja decente com as listas públicas, e não podemos prometer que o serviço gratuito vai durar para sempre, e é por isso que você pode exportar e hospedar o Pluck você mesmo. Última atualização em 24 de outubro de 2026.",
+    "lede": "Versão curta: a biblioteca é sua, seja decente com as listas públicas, e não podemos prometer que o serviço gratuito vai durar para sempre, e é por isso que você pode exportar e hospedar o Pluck você mesmo. Última atualização em 3 de dezembro de 2026.",
     "sections": {
       "service": {
         "title": "O serviço",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Mudanças e lei aplicável",
-        "body": "Podemos atualizar estes termos. Publicaremos a data no topo e enviaremos um e-mail para você sobre qualquer mudança relevante. Estes termos são regidos pela lei da Irlanda."
+        "body": "Podemos atualizar estes termos. Publicaremos a data no topo e enviaremos um e-mail para você sobre qualquer mudança relevante. Estes termos são regidos pela lei da Irlanda. Nestes termos, “nós” significa Niall Maher, o desenvolvedor independente na Irlanda que cria e mantém o Pluck."
       }
     },
     "box": {

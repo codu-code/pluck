@@ -395,7 +395,7 @@
       "description": "Wat Pluck bewaart, wat het nooit doet en hoe je alles meeneemt."
     },
     "title": "Privacy",
-    "lede": "Kort gezegd: we bewaren wat je plukt, zodat je het later kunt lezen. We lezen het niet, verkopen het niet en stoppen het niet in een AI-model. Laatst bijgewerkt op 24 november 2026.",
+    "lede": "Kort gezegd: we bewaren wat je plukt, zodat je het later kunt lezen. We lezen het niet, verkopen het niet en stoppen het niet in een AI-model. Laatst bijgewerkt op 3 december 2026.",
     "sections": {
       "store": {
         "title": "Wat we bewaren",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Vragen",
-      "body": "Mail <mail>{email}</mail> en we antwoorden binnen 30 dagen. Het bedrijf achter Pluck is Codú Limited, Ierland."
+      "body": "Mail <mail>{email}</mail> en we antwoorden binnen 30 dagen. Pluck wordt gemaakt en beheerd door Niall Maher, een onafhankelijke ontwikkelaar in Ierland."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "Het is jouw bibliotheek, doe netjes met openbare lijsten, en je kunt altijd exporteren en zelf hosten."
     },
     "title": "Voorwaarden",
-    "lede": "Kort gezegd: het is jouw bibliotheek, doe netjes met openbare lijsten, en we kunnen niet beloven dat de gratis dienst eeuwig blijft bestaan. Daarom kun je exporteren en zelf hosten. Laatst bijgewerkt op 24 oktober 2026.",
+    "lede": "Kort gezegd: het is jouw bibliotheek, doe netjes met openbare lijsten, en we kunnen niet beloven dat de gratis dienst eeuwig blijft bestaan. Daarom kun je exporteren en zelf hosten. Laatst bijgewerkt op 3 december 2026.",
     "sections": {
       "service": {
         "title": "De dienst",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Wijzigingen en recht",
-        "body": "We kunnen deze voorwaarden aanpassen. We zetten de datum bovenaan en mailen je over alles wat ertoe doet. Op deze voorwaarden is het Ierse recht van toepassing."
+        "body": "We kunnen deze voorwaarden aanpassen. We zetten de datum bovenaan en mailen je over alles wat ertoe doet. Op deze voorwaarden is het Ierse recht van toepassing. “We” betekent in deze voorwaarden Niall Maher, de onafhankelijke ontwikkelaar in Ierland die Pluck maakt en beheert."
       }
     },
     "box": {

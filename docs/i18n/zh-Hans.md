@@ -76,4 +76,4 @@ Sources checked: Safari 阅读列表 (Reading List) and Apple Reminders/Notes in
 
 ## Legal pages
 
-Privacy and Terms are translated conservatively and in full: every obligation, time limit (30 天, 90 天, 3 个工作日, 16 岁) and name (Codú Limited, Data Protection Commission) is kept. The translation notice says the English version applies if they differ.
+Privacy and Terms are translated conservatively and in full: every obligation, time limit (30 天, 90 天, 3 个工作日, 16 岁) and name (Niall Maher, Data Protection Commission) is kept. The translation notice says the English version applies if they differ.

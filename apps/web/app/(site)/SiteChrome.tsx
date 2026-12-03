@@ -49,7 +49,7 @@ export async function SitePage({ page, dark = false, footerNote, children }: { p
           </ul>
           <div className={styles.footerBase}>
             <LanguageSelect namespace="site" className={styles.footerLanguage} />
-            <span>© {new Date().getFullYear()} Codú Limited</span>
+            <span>© {new Date().getFullYear()} Niall Maher</span>
           </div>
         </div>
       </footer>

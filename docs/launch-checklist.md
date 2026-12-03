@@ -7,7 +7,7 @@ Everything between the code in this repo and Pluck being live, in order. Each li
 - [x] Push the repo to GitHub (`codu-code/pluck`, private until launch) and fill the repo links.
 - [x] Licence: Apache-2.0 for everything (root `LICENSE` and `NOTICE`, every package.json, `LICENCE` in `site.ts`), with `TRADEMARKS.md` for the name and logo, and a DCO sign-off on every commit (CONTRIBUTING.md, `.github/workflows/dco.yml`).
 - [x] Fill the legal placeholders (`pnpm test` lists any left: `scripts/placeholders.test.ts`).
-- [ ] Add the registered address of Codú Limited to Privacy once known.
+- [x] Privacy and Terms name Niall Maher, an independent developer in Ireland, as who runs Pluck (an individual App Store account, not a company).
 - [x] The connector clip: `ConnectLoop` plays in Settings, AI tools and on Connect your AI (`scripts/record-loop.mjs` records it for socials).
 - [ ] Design pass on `docs/design-gaps.md`: screens with no board, departures from the boards.
 

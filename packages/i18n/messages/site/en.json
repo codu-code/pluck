@@ -395,7 +395,7 @@
       "description": "What Pluck stores, what it never does, and how to take it all with you."
     },
     "title": "Privacy",
-    "lede": "Short version: we store what you pluck so you can read it later. We don't read it, sell it, or feed it to a model. Last updated 24 November 2026.",
+    "lede": "Short version: we store what you pluck so you can read it later. We don't read it, sell it, or feed it to a model. Last updated 3 December 2026.",
     "sections": {
       "store": {
         "title": "What we store",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Questions",
-      "body": "Email <mail>{email}</mail> and we answer within 30 days. The company behind Pluck is Codú Limited, Ireland."
+      "body": "Email <mail>{email}</mail> and we answer within 30 days. Pluck is made and run by Niall Maher, an independent developer in Ireland."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "It's your library, be decent with public lists, and you can always export and self-host."
     },
     "title": "Terms",
-    "lede": "Short version: it's your library, be decent with public lists, and we can't promise the free service lasts for ever, which is why you can export and self-host. Last updated 24 October 2026.",
+    "lede": "Short version: it's your library, be decent with public lists, and we can't promise the free service lasts for ever, which is why you can export and self-host. Last updated 3 December 2026.",
     "sections": {
       "service": {
         "title": "The service",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Changes and law",
-        "body": "We may update these terms. We'll post the date at the top and email you for anything that matters. These terms are governed by the law of Ireland."
+        "body": "We may update these terms. We'll post the date at the top and email you for anything that matters. These terms are governed by the law of Ireland. “We” in these terms means Niall Maher, the independent developer in Ireland who makes and runs Pluck."
       }
     },
     "box": {

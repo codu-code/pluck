@@ -14,7 +14,7 @@ Paste from `en.json`. Counts against Apple's limits:
 | description | 1482 | 4000 characters |
 | keywords | 99 | 100 bytes |
 
-Support URL https://getpluck.io/support, marketing URL https://getpluck.io, privacy policy https://getpluck.io/privacy. Category Productivity, then News. Copyright 2026 Codú Limited.
+Support URL https://getpluck.io/support, marketing URL https://getpluck.io, privacy policy https://getpluck.io/privacy. Category Productivity, then News. Copyright 2026 Niall Maher. The account is an individual one, so App Store shows Niall Maher as the seller.
 
 ## Screenshots
 
@@ -82,7 +82,7 @@ Every other language has its own set in `ipad/<lang>/` (frames 1 to 5), with the
 node scripts/store-ipad.mjs --lang de <dir with that language's 2.png … 5.png>
 ```
 
-App Store Connect takes `es` for both es-ES and es-MX. Frames 6 and 7 are not uploaded: they draw Settings that the iPad app does not have yet ("What it changed this week").
+App Store Connect takes `es` for both es-ES and es-MX.
 
 `EXPO_NO_DOTENV=1` keeps `.env.local`'s PostHog key out of the build. Each number's launch arguments: 2 `-demoDetail item:<kitchen>`, 3 `-demoDetail item:<habits>`, 4 `-demoRoute /lists -demoDetail list:<Lisbon, May>`, 5 (dark: `xcrun simctl ui booted appearance dark`) `-demoSection archive -demoDetail item:<Pastéis de Belém>`.
 
@@ -116,7 +116,7 @@ App Store Connect, Pluck, Featuring, Nominations, Create Nomination. Send it at 
 - **What is unique:** A fresh take on a familiar category. Read-it-later apps either nag you or quietly delete things. Pluck does neither: untouched items go to an Archive you can search, and the share sheet saves in place without opening the app. There's no AI in the app. People bring their own AI, and every change it makes is marked and can be undone in one tap. The whole app is open source, and anyone can run their own server.
 - **Accessibility:** Text grows with Dynamic Type; titles stop at 140%. VoiceOver labels on the controls and the kind glyphs. Light and dark mode throughout. Animations respect Reduce Motion.
 - **Localization:** English, German, French, Spanish, Italian, Dutch, Portuguese (Brazil), Japanese, Korean and Simplified Chinese at launch.
-- **About the team:** Made in Ireland by Codú, a coding community of about 10,000 developers. Built in the open.
+- **About the team:** Made in Ireland by Niall Maher, an independent developer who also runs Codú, a coding community of about 10,000 developers. Built in the open.
 - **Supplemental URLs:** [TESTFLIGHT PUBLIC LINK], https://getpluck.io, https://getpluck.io/connect, https://getpluck.io/open-source, https://github.com/codu-code/pluck.
 
 ## Promo video and posts
