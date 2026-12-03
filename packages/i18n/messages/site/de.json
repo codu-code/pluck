@@ -395,7 +395,7 @@
       "description": "Was Pluck speichert, was es nie tut und wie du alles mitnimmst."
     },
     "title": "Datenschutz",
-    "lede": "Kurz gesagt: Wir speichern, was du pflückst, damit du es später lesen kannst. Wir lesen es nicht, verkaufen es nicht und füttern kein Modell damit. Stand: 24. November 2026.",
+    "lede": "Kurz gesagt: Wir speichern, was du pflückst, damit du es später lesen kannst. Wir lesen es nicht, verkaufen es nicht und füttern kein Modell damit. Stand: 3. Dezember 2026.",
     "sections": {
       "store": {
         "title": "Was wir speichern",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Fragen",
-      "body": "Schreib an <mail>{email}</mail>, und wir antworten innerhalb von 30 Tagen. Das Unternehmen hinter Pluck ist Codú Limited, Irland."
+      "body": "Schreib an <mail>{email}</mail>, und wir antworten innerhalb von 30 Tagen. Pluck wird von Niall Maher entwickelt und betrieben, einem unabhängigen Entwickler in Irland."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "Es ist deine Bibliothek, geh anständig mit öffentlichen Listen um, und du kannst immer exportieren und selbst hosten."
     },
     "title": "Nutzungsbedingungen",
-    "lede": "Kurz gesagt: Es ist deine Bibliothek, geh anständig mit öffentlichen Listen um, und wir können nicht versprechen, dass es den kostenlosen Dienst für immer gibt; deshalb kannst du exportieren und selbst hosten. Stand: 24. Oktober 2026.",
+    "lede": "Kurz gesagt: Es ist deine Bibliothek, geh anständig mit öffentlichen Listen um, und wir können nicht versprechen, dass es den kostenlosen Dienst für immer gibt; deshalb kannst du exportieren und selbst hosten. Stand: 3. Dezember 2026.",
     "sections": {
       "service": {
         "title": "Der Dienst",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Änderungen und anwendbares Recht",
-        "body": "Wir können diese Bedingungen aktualisieren. Wir schreiben das Datum oben hin und schicken dir bei allem, was wichtig ist, eine E-Mail. Für diese Bedingungen gilt irisches Recht."
+        "body": "Wir können diese Bedingungen aktualisieren. Wir schreiben das Datum oben hin und schicken dir bei allem, was wichtig ist, eine E-Mail. Für diese Bedingungen gilt irisches Recht. „Wir“ bedeutet in diesen Bedingungen Niall Maher, den unabhängigen Entwickler in Irland, der Pluck entwickelt und betreibt."
       }
     },
     "box": {

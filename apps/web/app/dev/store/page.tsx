@@ -105,7 +105,7 @@ function Page({ store, device, english }: { store: Store; device: Device; englis
           <div><dt>Ratings</dt><dd>None yet</dd></div>
           <div><dt>Age</dt><dd>4+</dd></div>
           <div><dt>Category</dt><dd>Productivity</dd></div>
-          <div><dt>Developer</dt><dd>Codú</dd></div>
+          <div><dt>Developer</dt><dd>Niall Maher</dd></div>
           <div><dt>Languages</dt><dd>{store.locale.toUpperCase()} + 9 more</dd></div>
         </dl>
         <div className={device === "ipad" ? s.shotsWide : s.shots}>
@@ -132,12 +132,12 @@ function Page({ store, device, english }: { store: Store; device: Device; englis
         <section className={s.info}>
           <h2>Information</h2>
           <dl>
-            <div><dt>Seller</dt><dd>Codú Limited</dd></div>
+            <div><dt>Seller</dt><dd>Niall Maher</dd></div>
             <div><dt>Category</dt><dd>Productivity</dd></div>
             <div><dt>Compatibility</dt><dd>iPhone, iPad</dd></div>
             <div><dt>Languages</dt><dd>{LOCALES.join(", ")}</dd></div>
             <div><dt>Price</dt><dd>Free</dd></div>
-            <div><dt>Copyright</dt><dd>© 2026 Codú Limited</dd></div>
+            <div><dt>Copyright</dt><dd>© 2026 Niall Maher</dd></div>
           </dl>
         </section>
       </div>

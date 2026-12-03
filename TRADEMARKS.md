@@ -1,7 +1,7 @@
 # Trademarks
 
 The code is yours to use under the [Apache License 2.0](LICENSE). The name **Pluck** and the Pluck logo are not: they
-are trademarks of Codú Limited, and the Apache License says so too (section 6, "Trademarks").
+are trademarks of Niall Maher, and the Apache License says so too (section 6, "Trademarks").
 
 ## Fine without asking
 

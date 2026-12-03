@@ -395,7 +395,7 @@
       "description": "Cosa conserva Pluck, cosa non fa mai e come portare via tutto."
     },
     "title": "Privacy",
-    "lede": "In breve: conserviamo quello che prendi, così puoi leggerlo dopo. Non lo leggiamo, non lo vendiamo e non lo diamo in pasto a un modello. Ultimo aggiornamento: 24 novembre 2026.",
+    "lede": "In breve: conserviamo quello che prendi, così puoi leggerlo dopo. Non lo leggiamo, non lo vendiamo e non lo diamo in pasto a un modello. Ultimo aggiornamento: 3 dicembre 2026.",
     "sections": {
       "store": {
         "title": "Cosa conserviamo",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Domande",
-      "body": "Scrivi a <mail>{email}</mail> e rispondiamo entro 30 giorni. La società dietro Pluck è Codú Limited, Irlanda."
+      "body": "Scrivi a <mail>{email}</mail> e rispondiamo entro 30 giorni. Pluck è creato e gestito da Niall Maher, sviluppatore indipendente in Irlanda."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "La libreria è tua, comportati bene con le liste pubbliche, e puoi sempre esportare e fare self-hosting."
     },
     "title": "Termini",
-    "lede": "In breve: la libreria è tua, comportati bene con le liste pubbliche, e non possiamo promettere che il servizio gratuito duri per sempre, per questo puoi esportare e fare self-hosting. Ultimo aggiornamento: 24 ottobre 2026.",
+    "lede": "In breve: la libreria è tua, comportati bene con le liste pubbliche, e non possiamo promettere che il servizio gratuito duri per sempre, per questo puoi esportare e fare self-hosting. Ultimo aggiornamento: 3 dicembre 2026.",
     "sections": {
       "service": {
         "title": "Il servizio",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Modifiche e legge applicabile",
-        "body": "Possiamo aggiornare questi termini. Pubblicheremo la data in alto e ti scriveremo per qualsiasi modifica importante. Questi termini sono regolati dalla legge irlandese."
+        "body": "Possiamo aggiornare questi termini. Pubblicheremo la data in alto e ti scriveremo per qualsiasi modifica importante. Questi termini sono regolati dalla legge irlandese. In questi termini, «noi» indica Niall Maher, lo sviluppatore indipendente in Irlanda che crea e gestisce Pluck."
       }
     },
     "box": {

@@ -23,7 +23,7 @@ Key facts:
 - Items you never touch move to the Archive after 30 days (you pick the number, or turn it off). Nothing is deleted.
 - Lists: ordered, with a note and a tick per item. Private by default, public at /@handle/slug with one switch.
 - Imports from Pocket (CSV), Omnivore (export zip), Raindrop (CSV), Instapaper (CSV), Readwise Reader (CSV), Wallabag (JSON), Linkwarden (JSON), Karakeep (JSON) and any browser's bookmarks HTML. Export everything as JSON and Markdown, with a bookmarks.html that browsers and other apps import.
-- Made by Codú Limited, Ireland.
+- Made by Niall Maher, an independent developer in Ireland.
 - The site and the blog are in ${LOCALES.map((l) => `${LOCALE_NAMES[l]} (${base}${localePath(l, "/")})`).join(", ")}.
 
 ## Pages

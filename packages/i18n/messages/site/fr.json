@@ -395,7 +395,7 @@
       "description": "Ce que Pluck conserve, ce qu’il ne fait jamais, et comment tout emporter avec vous."
     },
     "title": "Confidentialité",
-    "lede": "En bref : nous conservons ce que vous cueillez pour que vous puissiez le lire plus tard. Nous ne le lisons pas, ne le vendons pas et ne le donnons à aucun modèle. Dernière mise à jour : 24 novembre 2026.",
+    "lede": "En bref : nous conservons ce que vous cueillez pour que vous puissiez le lire plus tard. Nous ne le lisons pas, ne le vendons pas et ne le donnons à aucun modèle. Dernière mise à jour : 3 décembre 2026.",
     "sections": {
       "store": {
         "title": "Ce que nous conservons",
@@ -448,7 +448,7 @@
     },
     "box": {
       "title": "Des questions",
-      "body": "Écrivez à <mail>{email}</mail> et nous vous répondons sous 30 jours. La société derrière Pluck est Codú Limited, en Irlande."
+      "body": "Écrivez à <mail>{email}</mail> et nous vous répondons sous 30 jours. Pluck est conçu et exploité par Niall Maher, développeur indépendant en Irlande."
     }
   },
   "terms": {
@@ -457,7 +457,7 @@
       "description": "C’est votre bibliothèque, faites preuve de bon sens avec les listes publiques, et vous pouvez toujours exporter et auto-héberger."
     },
     "title": "Conditions d’utilisation",
-    "lede": "En bref : c’est votre bibliothèque, faites preuve de bon sens avec les listes publiques, et nous ne pouvons pas promettre que le service gratuit durera toujours, c’est pourquoi vous pouvez exporter et auto-héberger. Dernière mise à jour : 24 octobre 2026.",
+    "lede": "En bref : c’est votre bibliothèque, faites preuve de bon sens avec les listes publiques, et nous ne pouvons pas promettre que le service gratuit durera toujours, c’est pourquoi vous pouvez exporter et auto-héberger. Dernière mise à jour : 3 décembre 2026.",
     "sections": {
       "service": {
         "title": "Le service",
@@ -493,7 +493,7 @@
       },
       "law": {
         "title": "Modifications et droit applicable",
-        "body": "Nous pouvons mettre à jour ces conditions. Nous indiquerons la date en haut de la page et vous enverrons un e-mail pour tout changement important. Ces conditions sont régies par le droit irlandais."
+        "body": "Nous pouvons mettre à jour ces conditions. Nous indiquerons la date en haut de la page et vous enverrons un e-mail pour tout changement important. Ces conditions sont régies par le droit irlandais. Dans ces conditions, « nous » désigne Niall Maher, le développeur indépendant en Irlande qui conçoit et exploite Pluck."
       }
     },
     "box": {
