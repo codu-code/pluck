@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck for iPhone, in beta · Pluck",
-      "description": "Pluck for iPhone is in public beta on TestFlight. Install it in a minute."
+      "title": "Pluck for iPhone and iPad · Pluck",
+      "description": "Pluck for iPhone and iPad is on the App Store. Free, and installed in a minute."
     },
-    "title": "Try it on your iPhone<dot>.</dot>",
-    "lede": "Pluck for iPhone is in public beta on TestFlight, Apple's app for trying apps before they reach the App Store. Pluck from the share sheet, read anywhere, even offline, and swipe to Later.",
-    "join": "Join the beta on TestFlight",
+    "title": "Get it on your iPhone<dot>.</dot>",
+    "lede": "Pluck is on the App Store, free, for iPhone and iPad. Pluck from the share sheet, read anywhere, even offline, and swipe to Later.",
+    "download": "Download on the App Store",
     "steps": {
       "get": {
-        "title": "Get TestFlight",
-        "body": "Install <app>TestFlight from the App Store</app>. It's free, and made by Apple."
-      },
-      "join": {
-        "title": "Join the beta",
-        "body": "Open <invite>the Pluck invite</invite> on your iPhone, tap Accept, then Install."
+        "title": "Get Pluck",
+        "body": "Install <app>Pluck from the App Store</app>. It's free."
       },
       "signIn": {
         "title": "Sign in",
@@ -575,10 +571,10 @@
         "body": "In any app, tap Share, scroll the app row to More, and drag Pluck to the front."
       }
     },
-    "needs": "Needs iOS 17 or later. TestFlight keeps Pluck up to date for you.",
+    "needs": "Needs iOS 16.4 or later.",
     "desktop": "On a computer? Point your iPhone's camera at this.",
-    "qrAlt": "QR code for the Pluck beta on TestFlight",
-    "feedback": "Something off? Take a screenshot in Pluck and TestFlight offers to send it to us. Or write to support@getpluck.io."
+    "qrAlt": "QR code for Pluck on the App Store",
+    "feedback": "Something off? Write to support@getpluck.io."
   },
   "blog": {
     "meta": {

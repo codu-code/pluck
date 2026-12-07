@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck voor iPhone, in bèta · Pluck",
-      "description": "Pluck voor iPhone is in openbare bèta op TestFlight. In een minuut geïnstalleerd."
+      "title": "Pluck voor iPhone en iPad · Pluck",
+      "description": "Pluck voor iPhone en iPad staat in de App Store. Gratis, en in een minuut geïnstalleerd."
     },
-    "title": "Probeer het op je iPhone<dot>.</dot>",
-    "lede": "Pluck voor iPhone is in openbare bèta op TestFlight, de app van Apple om apps uit te proberen voordat ze in de App Store staan. Pluk via het deelmenu, lees overal, ook offline, en veeg naar Later.",
-    "join": "Doe mee met de bèta op TestFlight",
+    "title": "Zet het op je iPhone<dot>.</dot>",
+    "lede": "Pluck staat in de App Store, gratis, voor iPhone en iPad. Pluk via het deelmenu, lees overal, ook offline, en veeg naar Later.",
+    "download": "Download in de App Store",
     "steps": {
       "get": {
-        "title": "Haal TestFlight",
-        "body": "Installeer <app>TestFlight uit de App Store</app>. Het is gratis, en van Apple."
-      },
-      "join": {
-        "title": "Doe mee met de bèta",
-        "body": "Open <invite>de Pluck-uitnodiging</invite> op je iPhone, tik op Accepteer en daarna op Installeer."
+        "title": "Haal Pluck",
+        "body": "Installeer <app>Pluck uit de App Store</app>. Het is gratis."
       },
       "signIn": {
         "title": "Log in",
@@ -575,10 +571,10 @@
         "body": "Tik in een app op Deel, scrol in de rij apps naar Meer en sleep Pluck naar voren."
       }
     },
-    "needs": "Werkt vanaf iOS 17. TestFlight houdt Pluck voor je bij.",
+    "needs": "Werkt vanaf iOS 16.4.",
     "desktop": "Op een computer? Richt de camera van je iPhone hierop.",
-    "qrAlt": "QR-code voor de Pluck-bèta op TestFlight",
-    "feedback": "Klopt er iets niet? Maak een screenshot in Pluck en TestFlight biedt aan hem naar ons te sturen. Of mail support@getpluck.io."
+    "qrAlt": "QR-code voor Pluck in de App Store",
+    "feedback": "Klopt er iets niet? Mail support@getpluck.io."
   },
   "blog": {
     "meta": {

@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck pour iPhone, en bêta · Pluck",
-      "description": "Pluck pour iPhone est en bêta publique sur TestFlight. L’installation prend une minute."
+      "title": "Pluck pour iPhone et iPad · Pluck",
+      "description": "Pluck pour iPhone et iPad est sur l’App Store. Gratuit, et installé en une minute."
     },
-    "title": "Essayez-le sur votre iPhone<dot>.</dot>",
-    "lede": "Pluck pour iPhone est en bêta publique sur TestFlight, l’app d’Apple pour essayer des apps avant leur arrivée sur l’App Store. Cueillez depuis le menu Partager, lisez partout, même hors ligne, et balayez vers Plus tard.",
-    "join": "Rejoindre la bêta sur TestFlight",
+    "title": "Installez-le sur votre iPhone<dot>.</dot>",
+    "lede": "Pluck est sur l’App Store, gratuit, pour iPhone et iPad. Cueillez depuis le menu Partager, lisez partout, même hors ligne, et balayez vers Plus tard.",
+    "download": "Télécharger dans l’App Store",
     "steps": {
       "get": {
-        "title": "Installez TestFlight",
-        "body": "Installez <app>TestFlight depuis l’App Store</app>. C’est gratuit, et c’est Apple qui le fait."
-      },
-      "join": {
-        "title": "Rejoignez la bêta",
-        "body": "Ouvrez <invite>l’invitation Pluck</invite> sur votre iPhone, touchez Accepter, puis Installer."
+        "title": "Installez Pluck",
+        "body": "Installez <app>Pluck depuis l’App Store</app>. C’est gratuit."
       },
       "signIn": {
         "title": "Connectez-vous",
@@ -575,10 +571,10 @@
         "body": "Dans n’importe quelle app, touchez Partager, faites défiler la rangée d’apps jusqu’à Plus, et faites glisser Pluck en tête."
       }
     },
-    "needs": "Nécessite iOS 17 ou plus récent. TestFlight tient Pluck à jour pour vous.",
+    "needs": "Nécessite iOS 16.4 ou plus récent.",
     "desktop": "Sur un ordinateur ? Visez ce code avec l’appareil photo de votre iPhone.",
-    "qrAlt": "Code QR de la bêta Pluck sur TestFlight",
-    "feedback": "Quelque chose cloche ? Faites une capture dans Pluck et TestFlight propose de nous l’envoyer. Ou écrivez à support@getpluck.io."
+    "qrAlt": "Code QR de Pluck sur l’App Store",
+    "feedback": "Quelque chose cloche ? Écrivez à support@getpluck.io."
   },
   "blog": {
     "meta": {

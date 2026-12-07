@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck per iPhone, in beta · Pluck",
-      "description": "Pluck per iPhone è in beta pubblica su TestFlight. Si installa in un minuto."
+      "title": "Pluck per iPhone e iPad · Pluck",
+      "description": "Pluck per iPhone e iPad è sull’App Store. Gratis, e si installa in un minuto."
     },
-    "title": "Provalo sul tuo iPhone<dot>.</dot>",
-    "lede": "Pluck per iPhone è in beta pubblica su TestFlight, l’app di Apple per provare le app prima che arrivino sull’App Store. Prendi dal menu Condividi, leggi ovunque, anche offline, e scorri verso Dopo.",
-    "join": "Unisciti alla beta su TestFlight",
+    "title": "Scaricalo sul tuo iPhone<dot>.</dot>",
+    "lede": "Pluck è sull’App Store, gratis, per iPhone e iPad. Prendi dal menu Condividi, leggi ovunque, anche offline, e scorri verso Dopo.",
+    "download": "Scarica su App Store",
     "steps": {
       "get": {
-        "title": "Scarica TestFlight",
-        "body": "Installa <app>TestFlight dall’App Store</app>. È gratis, ed è di Apple."
-      },
-      "join": {
-        "title": "Unisciti alla beta",
-        "body": "Apri <invite>l’invito di Pluck</invite> sul tuo iPhone, tocca Accetta e poi Installa."
+        "title": "Scarica Pluck",
+        "body": "Installa <app>Pluck dall’App Store</app>. È gratis."
       },
       "signIn": {
         "title": "Accedi",
@@ -575,10 +571,10 @@
         "body": "In qualsiasi app, tocca Condividi, scorri la riga delle app fino ad Altro e trascina Pluck all'inizio."
       }
     },
-    "needs": "Serve iOS 17 o successivo. TestFlight tiene Pluck aggiornato per te.",
+    "needs": "Serve iOS 16.4 o successivo.",
     "desktop": "Sei al computer? Inquadra questo codice con la fotocamera dell’iPhone.",
-    "qrAlt": "Codice QR per la beta di Pluck su TestFlight",
-    "feedback": "Qualcosa non va? Fai uno screenshot in Pluck e TestFlight ti propone di inviarcelo. Oppure scrivi a support@getpluck.io."
+    "qrAlt": "Codice QR di Pluck sull’App Store",
+    "feedback": "Qualcosa non va? Scrivi a support@getpluck.io."
   },
   "blog": {
     "meta": {

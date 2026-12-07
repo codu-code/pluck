@@ -6,11 +6,8 @@ import { ORIGIN } from "./origin";
 
 // Where the marketing site sends people.
 export const REPO_URL = "https://github.com/codu-code/pluck";
-// shortcut: the TestFlight beta page while the app is in public beta; swap in the App Store URL once it is live.
-export const APP_STORE_URL = "/iphone";
-// The public beta: anyone with the link can join (up to the limit set in App Store Connect, TestFlight, Public beta).
-export const TESTFLIGHT_URL = "https://testflight.apple.com/join/9JbctwC4";
-export const TESTFLIGHT_APP_URL = "https://apps.apple.com/app/testflight/id899247664";
+// The App Store listing. The site's own "iPhone" links go to /iphone, which has this, the set-up steps and a code to scan.
+export const APP_STORE_URL = "https://apps.apple.com/app/id6826823049";
 export const LICENCE = "Apache-2.0";
 export const CONNECTOR_URL = MCP_RESOURCE;
 

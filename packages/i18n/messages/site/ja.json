@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "iPhone版Pluck（ベータ） · Pluck",
-      "description": "iPhone版PluckはTestFlightで公開ベータ中です。1分でインストールできます。"
+      "title": "iPhone・iPad版Pluck · Pluck",
+      "description": "iPhone・iPad版PluckはApp Storeにあります。無料で、1分でインストールできます。"
     },
-    "title": "iPhoneで試す<dot>。</dot>",
-    "lede": "iPhone版Pluckは、App Store公開前のアプリを試せるAppleのアプリ、TestFlightで公開ベータ中です。共有メニューからPluckし、オフラインでもどこでも読めて、スワイプで「あとで」へ。",
-    "join": "TestFlightでベータに参加",
+    "title": "iPhoneに入れる<dot>。</dot>",
+    "lede": "PluckはApp Storeにあります。無料で、iPhoneとiPadで使えます。共有メニューからPluckし、オフラインでもどこでも読めて、スワイプで「あとで」へ。",
+    "download": "App Storeからダウンロード",
     "steps": {
       "get": {
-        "title": "TestFlightを入手",
-        "body": "<app>App StoreからTestFlight</app>をインストールします。無料で、Apple製です。"
-      },
-      "join": {
-        "title": "ベータに参加",
-        "body": "iPhoneで<invite>Pluckの招待</invite>を開き、「同意する」、続いて「インストール」をタップします。"
+        "title": "Pluckを入手",
+        "body": "<app>App StoreからPluck</app>をインストールします。無料です。"
       },
       "signIn": {
         "title": "サインイン",
@@ -575,10 +571,10 @@
         "body": "どのアプリでも共有をタップし、アプリの列を「その他」までスクロールして、Pluckを先頭にドラッグしてください。"
       }
     },
-    "needs": "iOS 17以降が必要です。TestFlightがPluckを最新の状態に保ちます。",
+    "needs": "iOS 16.4以降が必要です。",
     "desktop": "パソコンでご覧の方は、iPhoneのカメラをこちらに向けてください。",
-    "qrAlt": "TestFlightのPluckベータ用QRコード",
-    "feedback": "おかしな点があれば、Pluckでスクリーンショットを撮るとTestFlightから送信できます。support@getpluck.io へのメールでもどうぞ。"
+    "qrAlt": "App StoreのPluckのQRコード",
+    "feedback": "おかしな点があれば、support@getpluck.io までメールでお知らせください。"
   },
   "blog": {
     "meta": {
