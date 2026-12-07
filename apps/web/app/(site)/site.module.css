@@ -281,7 +281,7 @@
 
 /* Support */
 .soon { padding-bottom: 112px; }
-/* The iPhone beta: four steps, and a code to scan beside them on a wide screen (a phone has the link already). */
+/* The iPhone page: three steps, and a code to scan beside them on a wide screen (a phone has the link already). */
 .beta { margin-top: 48px; display: grid; grid-template-columns: minmax(0, 560px) auto; gap: 56px; align-items: start; }
 .betaStep { margin: 4px 0 0; color: var(--ink2); font-size: 17px; line-height: 26px; text-wrap: pretty; }
 .inlineLink { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }

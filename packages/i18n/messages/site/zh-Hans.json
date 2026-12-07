@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck iPhone 版公测 · Pluck",
-      "description": "Pluck iPhone 版正在 TestFlight 上公测，一分钟就能装好。"
+      "title": "Pluck iPhone 与 iPad 版 · Pluck",
+      "description": "Pluck iPhone 与 iPad 版已上架 App Store。免费，一分钟就能装好。"
     },
-    "title": "在你的 iPhone 上试试<dot>。</dot>",
-    "lede": "Pluck iPhone 版正在 TestFlight 上公测。TestFlight 是 Apple 用来在上架 App Store 前试用 App 的应用。从分享菜单摘下，随处阅读，离线也行，滑一下就放到稍后。",
-    "join": "在 TestFlight 上加入公测",
+    "title": "装到你的 iPhone 上<dot>。</dot>",
+    "lede": "Pluck 已上架 App Store，免费，支持 iPhone 和 iPad。从分享菜单摘下，随处阅读，离线也行，滑一下就放到稍后。",
+    "download": "在 App Store 下载",
     "steps": {
       "get": {
-        "title": "安装 TestFlight",
-        "body": "从 <app>App Store 安装 TestFlight</app>。免费，由 Apple 出品。"
-      },
-      "join": {
-        "title": "加入公测",
-        "body": "在 iPhone 上打开 <invite>Pluck 的邀请</invite>，轻点“接受”，再点“安装”。"
+        "title": "安装 Pluck",
+        "body": "从 <app>App Store 安装 Pluck</app>。免费。"
       },
       "signIn": {
         "title": "登录",
@@ -575,10 +571,10 @@
         "body": "在任意 App 里轻点“分享”，把 App 那一行滑到“更多”，再把 Pluck 拖到最前面。"
       }
     },
-    "needs": "需要 iOS 17 或更高版本。TestFlight 会帮你保持 Pluck 为最新版本。",
+    "needs": "需要 iOS 16.4 或更高版本。",
     "desktop": "在电脑上？用 iPhone 相机对准这里。",
-    "qrAlt": "TestFlight 上 Pluck 公测的二维码",
-    "feedback": "哪里不对？在 Pluck 里截个屏，TestFlight 会问你要不要发给我们。也可以写信到 support@getpluck.io。"
+    "qrAlt": "App Store 上 Pluck 的二维码",
+    "feedback": "哪里不对？写信到 support@getpluck.io。"
   },
   "blog": {
     "meta": {

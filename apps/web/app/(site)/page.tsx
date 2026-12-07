@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Link from "@/components/SiteLink";
 import type { ReactNode } from "react";
 import { JsonLd } from "@/components/JsonLd";
-import { APP_STORE_URL, REPO_URL, pageMeta } from "@/lib/site";
+import { REPO_URL, pageMeta } from "@/lib/site";
 import { CHROME_STORE_URL } from "@/lib/siteUrls";
 import { PasteBox } from "./PasteBox";
 import { Reveal } from "./Reveal";
@@ -209,7 +209,7 @@ export default async function Home() {
         <p className={`${styles.display} ${styles.closingBig}`}>{t.rich("closing.title", { br: () => <br />, dot })}</p>
         <div className={styles.buttons}>
           <Link href={CHROME_STORE_URL} className={`${styles.big} ${styles.bigPrimary}`}>{t("closing.chrome")}</Link>
-          <Link href={APP_STORE_URL} className={`${styles.big} ${styles.bigOutline}`}>{t("closing.iphone")}</Link>
+          <Link href="/iphone" className={`${styles.big} ${styles.bigOutline}`}>{t("closing.iphone")}</Link>
           <Link href="/signin" className={`${styles.big} ${styles.bigOutline}`}>{t("closing.web")}</Link>
         </div>
       </section>

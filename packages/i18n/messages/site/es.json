@@ -551,20 +551,16 @@
   },
   "iphone": {
     "meta": {
-      "title": "Pluck para iPhone, en beta · Pluck",
-      "description": "Pluck para iPhone está en beta pública en TestFlight. Se instala en un minuto."
+      "title": "Pluck para iPhone y iPad · Pluck",
+      "description": "Pluck para iPhone y iPad está en el App Store. Gratis, y se instala en un minuto."
     },
-    "title": "Pruébalo en tu iPhone<dot>.</dot>",
-    "lede": "Pluck para iPhone está en beta pública en TestFlight, la app de Apple para probar apps antes de que lleguen al App Store. Recoge desde el menú Compartir, lee en cualquier parte, incluso sin conexión, y desliza a Después.",
-    "join": "Únete a la beta en TestFlight",
+    "title": "Llévalo en tu iPhone<dot>.</dot>",
+    "lede": "Pluck está en el App Store, gratis, para iPhone y iPad. Recoge desde el menú Compartir, lee en cualquier parte, incluso sin conexión, y desliza a Después.",
+    "download": "Consíguelo en el App Store",
     "steps": {
       "get": {
-        "title": "Instala TestFlight",
-        "body": "Instala <app>TestFlight desde el App Store</app>. Es gratis y es de Apple."
-      },
-      "join": {
-        "title": "Únete a la beta",
-        "body": "Abre <invite>la invitación de Pluck</invite> en tu iPhone, toca Aceptar y luego Instalar."
+        "title": "Instala Pluck",
+        "body": "Instala <app>Pluck desde el App Store</app>. Es gratis."
       },
       "signIn": {
         "title": "Inicia sesión",
@@ -575,10 +571,10 @@
         "body": "En cualquier app, toca Compartir, desliza la fila de apps hasta Más y arrastra Pluck al principio."
       }
     },
-    "needs": "Necesita iOS 17 o posterior. TestFlight mantiene Pluck al día por ti.",
+    "needs": "Necesita iOS 16.4 o posterior.",
     "desktop": "¿En un ordenador? Apunta con la cámara de tu iPhone aquí.",
-    "qrAlt": "Código QR de la beta de Pluck en TestFlight",
-    "feedback": "¿Algo raro? Haz una captura en Pluck y TestFlight te ofrece enviárnosla. O escribe a support@getpluck.io."
+    "qrAlt": "Código QR de Pluck en el App Store",
+    "feedback": "¿Algo raro? Escribe a support@getpluck.io."
   },
   "blog": {
     "meta": {
