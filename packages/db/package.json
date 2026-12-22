@@ -16,7 +16,7 @@
   "dependencies": {
     "@pluck/extract": "workspace:*",
     "@pluck/shared-schemas": "workspace:*",
-    "better-auth": "1.7.12",
+    "better-auth": "1.7.16",
     "mongodb": "7.7.0",
     "zod": "4.6.7",
     "@pluck/i18n": "workspace:*"
