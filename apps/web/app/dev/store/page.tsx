@@ -207,7 +207,7 @@ function All({ stores, device, href }: { stores: Store[]; device: Device; href: 
         <h2>Featuring art and promo</h2>
         <div>
           {["KeyArt", "Header", "Hero-16x9", "Wide-4x1", "Square", "Portrait-3x4", "AppOfTheDay"].map((n) => <figure key={n}><img src={src(`featuring/Featuring-${n}.png`)} alt={n} /><figcaption>{n}</figcaption></figure>)}
-          {["pluck-promo-1080.mp4", "pluck-promo-9x16.mp4", "pluck-ipad-teaser-4x5.mp4"].map((n) => <figure key={n}><video src={src(`promo/${n}`)} controls muted loop playsInline /><figcaption>{n}</figcaption></figure>)}
+          {["pluck-promo-1080.mp4", "pluck-promo-9x16.mp4"].map((n) => <figure key={n}><video src={src(`promo/${n}`)} controls muted loop playsInline /><figcaption>{n}</figcaption></figure>)}
         </div>
       </section>
     </main>

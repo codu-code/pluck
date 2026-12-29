@@ -69,7 +69,6 @@ Stop `pnpm dev` before `pnpm e2e`: both use `apps/web/.next`.
 - [docs/i18n.md](docs/i18n.md): the ten languages and how to add a string.
 - [docs/deploy.md](docs/deploy.md): how getpluck.io is deployed (a human step; nothing here deploys itself).
 - [docs/design-gaps.md](docs/design-gaps.md): screens and copy that still want a designer.
-- [docs/launch-checklist.md](docs/launch-checklist.md): what is left before launch.
 - [GLOSSARY.md](GLOSSARY.md): the product words. [CLAUDE.md](CLAUDE.md): the rules of the codebase, for people and coding agents.
 
 ## Contributing

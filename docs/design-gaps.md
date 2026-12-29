@@ -63,7 +63,6 @@ The copy and behaviour departures for the site, the extension, the share sheet, 
 
 - The emails have no dark version. They set their own light colours, so a dark-mode client shows them light (or inverts them, as Gmail's app does to any email).
 - `pnpm design` notes a card inside a card on Connect (the drawn connector dialog inside its panel). It is a picture of another app's dialog, so it stays.
-- The site's GitHub links answer 404 until the repository is public at launch.
 - The one-tap result page (`/d/done`) is titled just "Pluck": it is a moment after a tap, not a page anyone looks for.
 
 ## Placeholders to fill

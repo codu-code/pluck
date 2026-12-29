@@ -1,6 +1,6 @@
 # Pluck for iPad: design handover
 
-Launch date: 14 January 2027. The boards are the source of truth. Copy values from them exactly and never round.
+The boards are the source of truth. Copy values from them exactly and never round.
 
 ## Where things are
 
@@ -18,7 +18,7 @@ Launch date: 14 January 2027. The boards are the source of truth. Copy values fr
 - `screens/light`, `screens/dark`: the same boards as PNGs. `spec.png` is the Spec board.
 - `docs/store/ipad`: the seven App Store screenshots (2064 × 2752), with text and art only, plus `strings.en.json`.
 - `docs/store/featuring`: featuring key art as layered SVG and PNG.
-- `docs/store/promo`: the iPad teaser (4:5) and the 9:16 promo.
+- `docs/store/promo`: the promo, square and 9:16.
 
 ## Layout rules
 

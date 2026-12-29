@@ -29,4 +29,4 @@ Self-hosted copies are run by their owners; report problems in the code here, an
 
 ## Supported versions
 
-Only the latest `main` is supported. getpluck.io deploys from it, and self-hosters update with `git pull && docker compose up -d --build`.
+Only the latest `main` is supported. getpluck.io deploys from it, and self-hosters update the way [docs/self-host.md](docs/self-host.md) says.
