@@ -20,7 +20,7 @@ Pluck is a fast, open-source URL saver with a first-class MCP connector. You plu
 | MCP server (inside Next.js at /mcp) | 12 tools, 2 resources, 4 prompts, OAuth for any MCP client, API-key auth for scripts and self-host | A delete tool by default (behind a scope). Any other public API |
 | Backend | REST API (used by our clients and the MCP layer only), Better Auth, page extraction and archiving, text search, public list pages with a narrow projection, email-in, expiry job, weekly rule-based digest | Any model call |
 
-**Fixed decisions.** Next.js App Router with TypeScript. MongoDB on an existing multi-region MongoDB Atlas cluster, in its own database. AWS for S3, SES and the small worker, defined with CDK. One Docker image for hosted and self-host. Free to use. MCP is the only public integration surface; the REST API is documented for self-hosters but not promised stable.
+**Fixed decisions.** Next.js App Router with TypeScript. MongoDB on Atlas, in its own database. AWS for S3, SES and the small worker, defined with CDK. One Docker image for hosted and self-host. Free to use. MCP is the only public integration surface; the REST API is documented for self-hosters but not promised stable.
 
 **Done means.** A save from Safari on iPhone, the Chrome popup, an email or an MCP tool call lands in the inbox within 300 ms, has the page text and a cover within 10 seconds, is searchable within 30 seconds, and shows up in the user's AI tool through the connector with full text available on request.
 
@@ -30,7 +30,7 @@ One Next.js image serves the web app, the marketing pages, the REST API and the 
 
 **Why no AI in the app.** It keeps the hosted cost near zero, it removes the thing that goes wrong most often in this category (runaway auto-tags), and it makes the product work with any AI tool. The MCP tools are designed so a model can do everything the old pipeline did, but only when you ask it to, with you watching.
 
-**Hosted vs self-host, same code.** Hosted runs on getpluck.io (Vercel to start, or one Fargate task), the shared Atlas cluster, S3 and SES. Self-host is `docker compose up` with `web`, `worker`, `mongod` and a local blob folder. The job queue is a Mongo collection with a `visibleAt` lease, so there is no SQS and no Redis anywhere.
+**Hosted vs self-host, same code.** Hosted runs on getpluck.io (Vercel to start, or one Fargate task), MongoDB Atlas, S3 and SES. Self-host is `docker compose up` with `web`, `worker`, `mongod` and a local blob folder. The job queue is a Mongo collection with a `visibleAt` lease, so there is no SQS and no Redis anywhere.
 
 **What stays out of the request path.** Email parsing, imports, exports, expiry and the digest. Extraction is the one thing that runs inline, because the user is waiting to see the title and cover, and it is capped at 5 seconds.
 
@@ -57,7 +57,7 @@ docs/             self-host.md, mcp.md
 
 ## Data model
 
-Pluck lives in its own database, `pluck`, on an existing MongoDB Atlas cluster, with its own database user scoped to that database only. Every document carries `userId`. Notes, todos and things are `items` with no URL, so there is one inbox and one search.
+Pluck lives in its own database, `pluck`, on MongoDB Atlas, with its own database user scoped to that database only. Every document carries `userId`. Notes, todos and things are `items` with no URL, so there is one inbox and one search.
 
 | Collection | Key fields | Purpose |
 |---|---|---|
@@ -195,7 +195,7 @@ Text search over titles, notes, tags, list names and the page body, filtered by 
 
 **Default.** A MongoDB `$text` index on `items.searchText` (title, excerpt, note, tag names, list names, site) and `contents.textMarkdown`, weighted 10 for title, 5 for note and tags, 1 for body. Exact URL matches pin to the top. Results carry the best snippet.
 
-**If the shared cluster has Atlas Search.** One `$search` index with `userId` as a filter field replaces `$text` behind `SEARCH_BACKEND=atlas`. Same API, better ranking and fuzzy matching.
+**If the cluster has Atlas Search.** One `$search` index with `userId` as a filter field replaces `$text` behind `SEARCH_BACKEND=atlas`. Same API, better ranking and fuzzy matching.
 
 **Filters.** `kinds[]`, `tagIds[]`, `listId`, `status`, `since`, `until`.
 
@@ -302,18 +302,14 @@ Served by the same Next.js app at `/`, `/connect`, `/open-source`, `/privacy`, `
 
 **Report flow.** Every public page has a Report link that posts to `POST /reports`. Reports land in a private admin list and in an email to `[ABUSE EMAIL]`. A per-list kill switch and a per-user kill switch exist in an admin route behind an allowlist.
 
-**Placeholders to fill before launch.** Legal entity, address, privacy and abuse emails, hosting provider and region, licence, repo URL, takedown response time.
-
-## Infrastructure and costs
-
-Pluck piggybacks on what already exists. The database is an existing multi-region Atlas cluster, already backed up and paid for. The rest is S3, SES and one small compute slot.
+## Infrastructure
 
 **Hosted (getpluck.io).**
 
 | Piece | Choice | Why |
 |---|---|---|
 | Compute | Vercel Hobby or Pro for the Next.js app to start, with the worker as a Vercel cron plus a `/api/worker/tick` route. Move to one Fargate task later if MCP long requests or egress cost bite | Zero ops, zero floor cost |
-| Database | An existing Atlas cluster, `pluck` database, dedicated user scoped to that database | Multi-region, backups and monitoring already paid for |
+| Database | MongoDB Atlas, `pluck` database, dedicated user scoped to that database | Managed backups and monitoring |
 | Blobs | One S3 bucket `pluck-content` in eu-west-1, lifecycle to IA at 90 days | Pennies |
 | Email | SES: domain identity for `in.getpluck.io`, MX record, receipt rule to S3, and outbound for the digest, magic links and report alerts | Pennies |
 | DNS and certs | Route53 for the domain, Vercel handles certs for the app, ACM for SES | |
@@ -322,21 +318,6 @@ Pluck piggybacks on what already exists. The database is an existing multi-regio
 **CDK stacks (3).** `DataStack` (S3 bucket, lifecycle, IAM user for the app), `EmailStack` (SES identities, receipt rule, MX), `DnsStack` (Route53 records). No VPC, no queues, no Lambdas in v1.
 
 **Self-host.** `docker compose up` with `web`, `worker`, `mongod` (8.2, single-node replica set) and a local blob volume. Minimum spec 1 vCPU, 1 GB RAM. Optional `minio` profile. `SEARCH_BACKEND=text` is the default and needs nothing extra.
-
-**Monthly cost at list prices.**
-
-| Line | Just Niall | 1,000 users |
-|---|---|---|
-| Compute (Vercel) | $0 to $20 | $20 to $40 |
-| Atlas | $0 (shared) | $0 to $20 extra storage |
-| S3 and egress | $1 | $15 |
-| SES | $0 | $5 |
-| Route53 and domain | $1 | $1 |
-| Total | about $2 to $22 | about $40 to $80 |
-
-The cost that matters is the one that is not there: no model calls, no vector store, no queue service, no NAT gateway. That is what makes "free forever" credible.
-
-**Guardrails on the shared cluster.** The `pluck` database user has `readWrite` on `pluck` only. A budget alarm on Atlas storage growth. Connection pool capped at 10 per instance. A nightly job that reports Pluck's share of the cluster.
 
 ## Engineering and design conventions
 
@@ -378,7 +359,7 @@ Each step ends green in CI and deployable.
 10. iOS Shortcut, then the Expo app and the Swift share extension.
 11. Docker Compose self-host path and `docs/self-host.md`.
 
-## Risks and open decisions
+## Risks
 
 | Risk | Likelihood | What we do |
 |---|---|---|
@@ -388,16 +369,7 @@ Each step ends green in CI and deployable.
 | Public lists used for spam or link farms | Medium | Handles required, `noindex` on lists under 7 days old or from accounts under 7 days old, a report link on every public page, per-list and per-user kill switches, rate limits on list copies |
 | Expiry archives something the user wanted | Low | Never deletes, lists are exempt, 7-day warning in the digest, Restore in one tap, "expired" filter in Archive |
 | Multi-link paste creates junk from tracking URLs | Medium | Strip known tracking params before `urlHash`, cap 50 per paste, show the count before committing on web |
-| Shared Mongo blast radius | Medium | Own database, own scoped user, pool cap, storage alarm, nightly share report. Move to a separate cluster if Pluck passes 10% of storage |
 | Vercel limits on long MCP calls or egress | Low | The one-image Fargate path is a day's work and is in the Compose file already |
 | Paywalls and bot walls on server fetch | High | Client-side capture is the default. Honest copy and the Wayback link when it fails |
 | App Store rejection | Medium | Demo account, hosted default server, the Shortcut shipped first |
 | Abuse of email-in and the save endpoint on a free product | Medium | Per-user tokens, rate limits, size caps, a kill switch per user |
-
-**Open decisions.**
-
-- Vercel vs one Fargate task for the hosted app (start on Vercel, revisit at 500 users)
-- Does the cluster tier include Atlas Search? If yes, `SEARCH_BACKEND=atlas` from day one
-- Expo SDK 55 vs 54
-- Public list URL: `/@handle/slug` or `/l/<short-id>`
-- Email-in domain: `in.getpluck.io`

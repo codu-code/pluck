@@ -8,7 +8,7 @@
 
 Pluck is the fastest way to grab a link and the cleanest way to hand your library to the AI tool you already use. You pluck things from anywhere in one tap: articles, videos, threads, PDFs, a note, a thing to buy. Pluck keeps the page, not just the link, and gets out of the way. When you want to do something with your saves, you ask your AI, which reads your whole library over one MCP connector. There is no AI inside the app. That is a feature, and it is what makes Pluck work with Claude, ChatGPT, Cursor or anything else that speaks MCP.
 
-**Who it is for.** Builders, writers and students who save a lot and want a tool that does not pretend to be clever. People who left Pocket and Omnivore. People who already live in an AI tool and want their saves there. And, first of all, Niall.
+**Who it is for.** Builders, writers and students who save a lot and want a tool that does not pretend to be clever. People who left Pocket and Omnivore. People who already live in an AI tool and want their saves there.
 
 **The promise.** Pluck it. Sort it later.
 
@@ -18,7 +18,7 @@ Pluck is the fastest way to grab a link and the cleanest way to hand your librar
 - No AI tagging mess, because there is no AI in the app. Your tags are your tags. Your AI only touches them when you ask.
 - The library is in your AI in 30 seconds. One connector URL, twelve tools, four prompts that do the tidying, list-building and idea work on request.
 - Lists are what you are making: a book, an issue, a talk, a trip, things to buy. Private by default. Public with one switch.
-- Free, open source, and runs on a shared database that costs nothing extra. It will not shut down with two weeks' notice.
+- Free and open source. It will not shut down with two weeks' notice.
 
 **What it is not.** Not a beautiful long-form reader. Not a second brain. Not a social network. Not an AI product. It is the inbox that feeds the thing you actually use to think.
 
@@ -117,7 +117,7 @@ Written as the person experiences it, with the one thing that must be true at th
 
 **Flow 14. Make a list for a project.** From Lists, New list: a name and an optional one-line purpose. Add items three ways: from the inbox with `a`, from the extension popup, or from the share sheet's third chip. Inside the list, drag to reorder, tick an item when it is read, bought or done, and write a note per item that lives only in that list. Must be true: an item in three lists shows three different notes, and a tick in one list does not change the item's status elsewhere.
 
-**Flow 15. Share a list.** In the list header, one switch: Private or Public. Public asks for your handle once, then shows the link `getpluck.io/@niall/best-mcp-reading` with a copy button. The public page is clean: list name, purpose, your name, items in your order with cover, title, site and your note, links out. No ticks, no tags, no page text. A "Pluck this list" button copies the list into the visitor's own Pluck, or opens sign-up. A Report link sits in the footer. Must be true: flipping back to Private returns a 404 within a minute, and stored page text was never served.
+**Flow 15. Share a list.** In the list header, one switch: Private or Public. Public asks for your handle once, then shows the link `getpluck.io/@you/best-mcp-reading` with a copy button. The public page is clean: list name, purpose, your name, items in your order with cover, title, site and your note, links out. No ticks, no tags, no page text. A "Pluck this list" button copies the list into the visitor's own Pluck, or opens sign-up. A Report link sits in the footer. Must be true: flipping back to Private returns a 404 within a minute, and stored page text was never served.
 
 **Flow 16. Import.** Settings, Import, drop a Pocket CSV, Omnivore zip, Raindrop CSV or bookmarks HTML. Progress bar with done and failed. Items land as Archived with the import's own tags only. Must be true: it runs in the background and the page can be closed.
 
@@ -273,8 +273,6 @@ Five pages, all on getpluck.io, same brand, no cream.
 - **Privacy.** What we store, what we don't do, your AI tool's own terms, public lists, email-in, one cookie, where it lives, export and delete, your rights (Irish DPC).
 - **Terms.** Age 16+, your library is yours, public list rules (no illegal content, nothing that sexualises minors, no harassment, doxxing, spam, malware or infringement), takedown, stored pages are a private cache, fair use and rate limits, 90 days' notice if the free service ever ends, Irish law.
 
-Placeholders to fill before launch: legal entity, address, privacy and abuse emails, hosting provider and region, licence, repo URL, takedown response time.
-
 ## Onboarding and first run
 
 The first five minutes must land three things: a pluck that keeps the page, a library that stays yours, and your AI reading it. Nothing else is introduced until those three happen.
@@ -294,30 +292,3 @@ On iOS the first run is sign in, two frames showing the share sheet, and "Try it
 **Budgets.** Pluck acknowledged on any surface: 300 ms. Share extension open to tick: 300 ms. Popup open to "Plucked": 300 ms. Title and cover on the row: 10 s. Searchable: 30 s. Inbox first paint, 50 rows: 400 ms. Search, 5,000 items: 300 ms. Web JS on the inbox route: under 150 KB gzipped. iOS cold start to inbox: 1 s.
 
 **Offline.** iOS caches the inbox and the last 200 opened items and queues plucks. The extension queues plucks. The web app is a PWA with an app shell cached and an "offline, will sync" bar.
-
-## Success metrics
-
-The product works if plucks get used and the app stays fast and boring.
-
-| Metric | Target at 8 weeks | Why |
-|---|---|---|
-| Use rate: items opened, highlighted, in a list or done within 30 days | 40% or more | The point. Pocket-style apps sit near 5% |
-| Plucks per active user per week | 10 or more | Capture is frictionless |
-| Share of plucks from the share sheet and extension | over 70% | The front doors work |
-| Active users with at least one list of 5 or more items | over 50% | Lists are how projects happen |
-| Public lists made, and sign-ups from a public page | 1 in 10 lists public, 20% of sign-ups from a shared list | The only growth loop that does not cost money |
-| Connector adoption among active users | over 50% | Without it, Pluck is just a list |
-| Weekly email open rate | over 60% | The loop closes |
-| p95 pluck-to-searchable | under 30 s | Feels instant |
-| Detector findings on main | 0 | The design stays human |
-
-**Personal success (Niall).** Pluck replaces everything else by week 4, the Codú post a month starts from a `content_ideas` conversation, and the app has not needed a single model call to get there.
-
-## Open questions
-
-- [ ] Type: pay for Söhne and Tiempos, or stay on Geist and Source Serif at zero cost?
-- [ ] Digest day: Monday 06:00 local, or user picks?
-- [ ] Public list URL: `/@handle/slug` (handles for sharers only) or `/l/<short-id>` (no handles)?
-- [ ] Should a public list show its "Pluck this list" count as light social proof? (Spec says no.)
-- [ ] Is "Thing" the right kind name for buy-lists, or "Buy"?
-- [ ] Expiry default: Inbox and Later, or Inbox only? (Spec says both.)

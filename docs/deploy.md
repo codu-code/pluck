@@ -4,7 +4,7 @@ The hosted service: the Next.js app and its cron worker on **Vercel** (Pro, for 
 
 ## 1. MongoDB Atlas
 
-1. In the existing cluster, add a database user `pluck-app` with the built-in role **readWrite on the `pluck` database only**.
+1. In your cluster, add a database user `pluck-app` with the built-in role **readWrite on the `pluck` database only**.
 2. Network access: Vercel functions have no fixed IPs. Either use the Atlas integration for Vercel, or allow `0.0.0.0/0` with the strong password and TLS the connection string already uses.
 3. The connection string, with the database name: `mongodb+srv://pluck-app:<password>@<cluster>/pluck?retryWrites=true&w=majority`. Indexes are created by the app on first use.
 
@@ -26,7 +26,7 @@ The address for alarms is passed at deploy time so it never lands in the repo. T
 
 Then:
 
-1. **DNS on Vercel.** Add every `Dns*` output to the domain: `node scripts/vercel-dns.mjs infra/cdk/cdk-outputs.json getpluck.io` prints the `vercel dns add` commands; add `--apply` to run them with your Vercel login. The domain belongs to the `codu` team: run `vercel switch codu` first, or every add is refused with `permission_denied`.
+1. **DNS on Vercel.** Add every `Dns*` output to the domain: `node scripts/vercel-dns.mjs infra/cdk/cdk-outputs.json getpluck.io` prints the `vercel dns add` commands; add `--apply` to run them with your Vercel login. If the domain belongs to a Vercel team, run `vercel switch <team>` first, or every add is refused with `permission_denied`.
 2. **Activate the receipt rule set** (CloudFormation cannot): run the `ActivateRuleSet` output.
 3. **SES out of the sandbox:** in the SES console, request production access for eu-west-1 (transactional mail: sign-in links and a weekly digest people opt into). Until then SES only sends to verified addresses.
 4. **Confirm the alert subscription:** AWS emails the alert address a link; alarms reach it only after you click it.
